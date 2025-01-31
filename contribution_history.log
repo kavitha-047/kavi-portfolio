@@ -14,3 +14,4 @@
 [2025-01-21 21:00:59] Commit #14: Fix mobile menu scroll lock issue
 [2025-01-27 10:54:05] Commit #15: Improve command palette keyboard navigation focus
 [2025-01-31 21:09:48] Commit #16: Tweak custom cursor responsiveness on hover targets
+[2025-01-31 10:31:00] Commit #17: Optimize background glow blur diameters
