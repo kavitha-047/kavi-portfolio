@@ -38,3 +38,4 @@
 [2025-02-27 09:03:24] Commit #38: Fix type annotations on project items
 [2025-02-28 23:52:03] Commit #39: Optimize client-side PDF rendering buffer size
 [2025-03-02 22:11:50] Commit #40: Tweak mobile navigation slide-in transitions
+[2025-03-02 20:53:11] Commit #41: Fix mobile menu scroll lock issue
