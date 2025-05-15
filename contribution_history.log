@@ -85,3 +85,4 @@
 [2025-05-11 15:21:28] Commit #85: Optimize client-side PDF rendering buffer size
 [2025-05-15 14:24:44] Commit #86: Adjust scroll progress indicator speed
 [2025-05-15 23:56:13] Commit #87: Update README.md with live netlify links
+[2025-05-15 17:57:20] Commit #88: Add viewport settings for device scaling
