@@ -83,3 +83,4 @@
 [2025-05-09 11:36:20] Commit #83: Update experience timeline dates and certificates
 [2025-05-09 22:47:50] Commit #84: Tweak skills percentage chart count speeds
 [2025-05-11 15:21:28] Commit #85: Optimize client-side PDF rendering buffer size
+[2025-05-15 14:24:44] Commit #86: Adjust scroll progress indicator speed
