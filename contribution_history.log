@@ -93,3 +93,4 @@
 [2025-05-22 13:44:51] Commit #93: Add fallback visuals for missing portfolio photos
 [2025-05-22 16:35:25] Commit #94: Tweak interactive SVG compass rotation speed
 [2025-05-29 14:53:03] Commit #95: Fix z-index collision on custom cursor overlay
+[2025-05-31 21:16:25] Commit #96: Refactor grid alignment on featured projects
