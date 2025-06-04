@@ -95,3 +95,4 @@
 [2025-05-29 14:53:03] Commit #95: Fix z-index collision on custom cursor overlay
 [2025-05-31 21:16:25] Commit #96: Refactor grid alignment on featured projects
 [2025-06-04 22:50:48] Commit #97: Update README.md with live netlify links
+[2025-06-04 16:30:52] Commit #98: Fix dark mode transition flashing on chrome
