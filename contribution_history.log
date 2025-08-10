@@ -135,3 +135,4 @@
 [2025-08-09 08:20:28] Commit #135: Tweak mobile navigation slide-in transitions
 [2025-08-10 23:37:04] Commit #136: Refactor form loading indicator states
 [2025-08-10 11:05:22] Commit #137: Tweak interactive SVG compass rotation speed
+[2025-08-10 15:35:32] Commit #138: Add viewport settings for device scaling
