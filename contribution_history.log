@@ -184,3 +184,4 @@
 [2025-10-21 21:24:54] Commit #184: Update portfolio hero section typography
 [2025-10-23 21:19:46] Commit #185: Add checkmark check logs in project modal list
 [2025-10-23 08:31:15] Commit #186: Refactor page wrapper component integrations
+[2025-10-27 10:23:58] Commit #187: Fix z-index collision on custom cursor overlay
