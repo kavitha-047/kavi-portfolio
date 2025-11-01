@@ -188,3 +188,4 @@
 [2025-10-28 23:24:18] Commit #188: Add fallback visuals for missing portfolio photos
 [2025-10-29 10:28:14] Commit #189: Cleanup unused boilerplate files
 [2025-10-29 10:35:27] Commit #190: Add viewport settings for device scaling
+[2025-11-01 23:56:29] Commit #191: Fix mobile menu scroll lock issue
