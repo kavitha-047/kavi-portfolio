@@ -211,3 +211,4 @@
 [2025-12-07 09:00:39] Commit #211: Tweak custom cursor responsiveness on hover targets
 [2025-12-07 15:49:06] Commit #212: Update experience timeline dates and certificates
 [2025-12-11 22:06:45] Commit #213: Fix z-index collision on custom cursor overlay
+[2025-12-11 19:00:23] Commit #214: Add fallback visuals for missing portfolio photos
