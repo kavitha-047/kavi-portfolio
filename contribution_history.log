@@ -221,3 +221,4 @@
 [2025-12-20 14:38:49] Commit #221: Improve command palette keyboard navigation focus
 [2025-12-21 19:55:11] Commit #222: Fix dark mode transition flashing on chrome
 [2025-12-21 08:57:34] Commit #223: Update WordPress service category descriptions
+[2025-12-24 10:59:39] Commit #224: Fix mobile menu scroll lock issue
